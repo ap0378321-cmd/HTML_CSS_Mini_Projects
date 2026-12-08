@@ -1,0 +1,64 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+   --red: #d2191f;
+
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ 
+}
+
+.main{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 10px;
+}
+
+.container{
+    
+    background-color: #FAD1D1;
+    margin: 25px auto;
+    max-height: 1200px;
+    width: 800px;
+    padding: 20px 40px;
+
+
+}
+
+.content{
+    /* display: flex;
+    flex-direction: column;
+    gap: 20px; */
+    text-align: center;
+    border: 2px dashed #d2191f;
+    padding: 30px;
+    font-weight: 500;
+
+}
+
+img{
+    height: 200px;
+    
+}
+
+h1 , h2 , p , img{
+    padding-top: 10px;
+}
+
+p{
+    font-size: 1.3rem;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+ 
+
+
+.bloodimage{
+    height: 150px;
+}

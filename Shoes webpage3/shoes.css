@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+body{
+    font-family: "Inter" , sans-serif;
+    font-optical-sizing: auto;
+
+}
+
+main{
+    display: flex;
+    gap: 16px;
+    padding-top: 40px;
+    max-width: 1150px;
+    margin: 0 auto;
+
+}
+
+.image-section{
+    display: flex;
+    gap: 16px;
+
+}
+
+aside{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.content h1{
+    font-size: 36px;
+     font-weight: 600;
+}
+
+.content h2{
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+.content-header{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    
+}
+
+.content-header h4{
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.green-text{
+    color: #29aa04;
+    font-weight: 600;
+    font-size: 24px;
+
+}
+
+.price-section{
+
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin: 8px;
+    
+}
+
+.price-section h2{
+    font-weight: 600;
+    font-size: 24px; 
+
+}
+
+.price-section p{
+    font-weight: 600;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.5);
+ 
+}
+
+.sizes{
+    display: grid;
+    grid-template-columns :1fr  1fr;
+     
+}
+
+.size{
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    padding: 10px 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+   cursor: pointer;
+   margin:5px;
+}
+
+.size-header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.size-header{
+   margin: 18px ;
+   margin-top: 22px;
+   font-size: 18px;
+   font-weight: 600;
+
+}
+
+.button-container{
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 20px;
+
+}
+
+button{
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+button:hover{
+    opacity: 0.6;
+
+}
+
+.add-to-beg{
+    color: white;
+    background-color: black;
+}
+
+
+
+
+

@@ -1,0 +1,204 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    
+}
+
+main {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Background image */
+.imgcontainer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.imgcontainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Food images container */
+.content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.text-content{
+     margin-top: 80px;
+}
+
+/* Common food image styling */
+.food {
+    position: absolute;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Individual food images */
+.burger {
+    width: 330px;
+    top: 19%;
+    left: 7%;
+}
+
+.tomato1 {
+    width: 80px;
+    top: 5%;
+    left: 68%;
+}
+
+.tomato2 {
+    width: 100px;
+    bottom: 14%;
+    left: 18%;
+}
+
+.pizza {
+    width: 330px;
+    top: 15%;
+    right: 10%;
+}
+
+.momo {
+    width: 220px;
+    bottom: 9%;
+    right: 10%;
+}
+
+.leaf {
+    width: 100px;
+    top: 6%;
+    right: 60%;
+}
+
+.center-content{
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+section h1{
+    line-height: 60px;
+    font-size: 60px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #ca0306;
+}
+
+section p{
+    font-size: 23px;
+    line-height: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0 auto;
+    max-width: 400px;
+}
+ 
+.info-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    gap: 16px;
+    border-radius: 16px;
+    box-shadow: 0px 8px 32px rgba(12, 12, 12, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.info-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px;
+}
+
+.info-icon{
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+
+}
+
+.info-number{
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+.info-label{
+   
+    font-size: 16px;
+    color: black;
+    font-weight: 500;
+}
+
+.info-text{
+    color: #ca0306;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Responsive for mobile */
+/* 
+@media (max-width: 600px) {
+    .burger {
+        width: 160px;
+        top: 25%;
+        left: 3%;
+    }
+
+    .tomato1 {
+        width: 75px;
+        top: 12%;
+        left: 40%;
+    }
+
+    .tomato2 {
+        width: 65px;
+        bottom: 15%;
+        left: 10%;
+    }
+
+    .pizza {
+        width: 170px;
+        top: 22%;
+        right: 2%;
+    }
+
+    .momo {
+        width: 140px;
+        bottom: 10%;
+        right: 5%;
+    }
+
+    .leaf {
+        width: 80px;
+        top: 8%;
+        right: 25%;
+    }
+}  */
